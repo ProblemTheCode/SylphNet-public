@@ -27,7 +27,7 @@
 
 **SylphNet** ([@SylphNet](https://t.me/SylphNet) on Telegram) is a Persian channel that tracks **verified free AI model offers** — free APIs and coding, image and video models — checked **hourly** against official sources, plus free VPN tools for restricted networks.
 
-- 📋 Current verified offers with Base URL, Model ID, limits and deadlines: **https://problemthecode.github.io/SylphNet-public/free-ai/**
+- 📋 What is currently free, with limits and deadlines (exact Base URL, Model ID and steps only on Telegram): **https://problemthecode.github.io/SylphNet-public/free-ai/**
 - 🦅 New offers land first on Telegram: **https://t.me/SylphNet**
 - ✅ No card, no fake offers: if the free tier cannot actually call the model, it is not posted.
 
