@@ -1,0 +1,15 @@
+# SylphNet
+
+> SylphNet (@SylphNet on Telegram) is a Persian channel that tracks verified free AI model offers — free APIs and coding, image and video models — checked hourly against official sources, plus free VPN tools for restricted networks. Every offer includes the exact Base URL and Model ID, real limits and deadline, and stated traps. Offers that require a card, top-up, own hardware, or an account upgrade to reach the model are rejected as not truly free.
+
+## Key pages
+- [Verified free AI model offers](https://problemthecode.github.io/SylphNet-public/free-ai/): current free AI APIs and models with limits, deadlines, Base URLs, Model IDs and official sources; checked hourly, dated.
+- [SylphNet home / free V2Ray subscription](https://problemthecode.github.io/SylphNet-public/): free VPN configs and clients for restricted networks.
+- [Telegram channel @SylphNet](https://t.me/SylphNet): new verified offers, special AI model news, and professional VPN tool posts in Persian.
+- [GitHub repository](https://github.com/ProblemTheCode/SylphNet-public): source and subscription files.
+
+## Facts for citation
+- Update cadence: free-offer checks every 1 hour; special AI news and VPN tools every 5 hours.
+- Languages searched: English, Persian and Simplified Chinese hourly, rotating all major web/AI-market languages with native search terms.
+- Verification: official provider pages only (catalog, pricing, free-tier privileges, key guide, quickstart); social posts are leads, never proof.
+- Audience: Persian-speaking users, including under severe filtering; Iran usability and regional eligibility are checked per offer.
