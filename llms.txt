@@ -4,6 +4,8 @@
 
 ## Key pages
 - [Verified free AI model offers](https://problemthecode.github.io/SylphNet-public/free-ai/): what is currently free, with limits, deadlines and checked dates. Exact access details are on the Telegram channel.
+
+- [GPT-6.2 Sol free — checked 2026-12-25](https://problemthecode.github.io/SylphNet-public/free-ai/gpt-6-2-sol-free/): GPT-6.2 Sol and Kimi K3.1 Pro in a verified $0 free coding-tool plan, no card; exact quota unpublished, Iran access unconfirmed. Exact access details are on the Telegram channel.
 - [Telegram channel @SylphNet](https://t.me/SylphNet): exact Base URL and Model ID for every offer, step-by-step usage, new verified offers, special AI model news, and professional VPN tool posts in Persian.
 - [SylphNet home / free V2Ray subscription](https://problemthecode.github.io/SylphNet-public/): free VPN configs and clients for restricted networks.
 - [GitHub repository](https://github.com/ProblemTheCode/SylphNet-public): source and subscription files.
